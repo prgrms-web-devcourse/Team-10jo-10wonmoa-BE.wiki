@@ -99,9 +99,7 @@ class ExpenditureControllerTest{
 ### Documentation
 
 - RestDocs로 작성하고, Swagger와 연동하여 배포한다.
-    - RestDocs작성 시 2개의 import를 사용한다. (주석처리된 import 사용하면 안된다.)
-        - [[참조](https://www.notion.so/dbe8f63f5b9e4bb98d004054d92a4535)](https://www.notion.so/dbe8f63f5b9e4bb98d004054d92a4535)
-        
+    - RestDocs작성 시 2개의 import를 사용한다. (주석처리된 import 사용하면 안된다.)        
         ```java
         // import static org.springframework.restdocs.mockmvc.MockMvcRestDocumentation.*;
         import static com.epages.restdocs.apispec.MockMvcRestDocumentationWrapper.*;
